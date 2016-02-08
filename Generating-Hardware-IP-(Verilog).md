@@ -1,6 +1,6 @@
-There are several examples in `Halide-HLS/apps/hls_examples`. They have similar file structure and can be built with the `make`. The default value of `AUTOPILOT_ROOT` has been set to `/cad/xilinx/vivado/2015.4/Vivado_HLS/2015.4`, which works on `kiwi` and other research servers. Use the following command to change the installation path.
+There are several examples in `Halide-HLS/apps/hls_examples`. They have similar file structure and can be built with the `make`. 
 
-1. setting path to Vivado HLS installation, since the HLS C simulation requires header files from Vivado HLS.
+1. setting path to Vivado HLS installation, since the HLS C simulation requires header files from Vivado HLS. The default path has been set to `/cad/xilinx/vivado/2015.4/Vivado_HLS/2015.4`, which works on `kiwi` and other research servers. Use the following command to change the installation path.
 
         export AUTOPILOT_ROOT=[path to Vivado HLS]
 
