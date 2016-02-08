@@ -15,3 +15,5 @@ There are several examples in `Halide-HLS/apps/hls_examples`. They have similar 
 3. Running HLS C simulation. The simulation verifies the functionality of HLS C design by checking the outputs with the Halide CPU implementation.
 
         make out.png
+
+4. Synthesizing HLS C with Vivado HLS GUI
