@@ -16,4 +16,4 @@ There are several examples in `Halide-HLS/apps/hls_examples`. They have similar 
 
         make out.png
 
-4. Synthesizing HLS C with Vivado HLS GUI
+4. Synthesizing HLS C with Vivado HLS GUI (TBD)
