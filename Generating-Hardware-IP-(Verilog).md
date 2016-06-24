@@ -4,7 +4,7 @@ There are several examples in `Halide-HLS/apps/hls_examples`. The supported exam
 
         make pipeline_hls.cpp
 
-    The DUT (design under test) is a HLS-synthesizeable C source file `hls_target.cpp`, which can be synthesized to Verilog using Vivado HLS compiler.
+    The accelerator kernel design is a HLS-synthesizeable C source file `hls_target.cpp`, which can be synthesized to Verilog using Vivado HLS compiler.
 
 
 2. Running C simulation. The simulation verifies the functionality of HLS C design by checking the outputs with the Halide CPU implementation reference.
