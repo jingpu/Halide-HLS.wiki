@@ -2,9 +2,10 @@ There are several examples in `Halide-HLS/apps/hls_examples`. The supported exam
 
 1. generating hardware accelerator design.
 
+        cd Halide-HLS/apps/hls_examples/[app_name]
         make pipeline_hls.cpp
 
-    The accelerator kernel design is a HLS-synthesizeable C source file `hls_target.cpp`, which can be synthesized to Verilog using Vivado HLS compiler.
+    The command generates a HLS kernel (`hls_target.cpp`) and a C test wrapper (`pipeline_hls.cpp`) for the application. The accelerator kernel design `hls_target.cpp` can be synthesized to Verilog using Vivado HLS compiler.
 
 
 2. Running C simulation. The simulation verifies the functionality of HLS C design by checking the outputs with the Halide CPU implementation reference.
