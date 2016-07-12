@@ -8,7 +8,7 @@ The following has been tested on Ubuntu 14.04LTS and 15.04.
 
         git clone git@github.com:jingpu/Halide-HLS.git
 
-3. setting path to LLVM 3.5 and Clang 3.5
+3. setting path to LLVM 3.5 and Clang 3.5 (also work with LLVM 3.6)
 
         export LLVM_CONFIG=/usr/lib/llvm-3.5/bin/llvm-config
         export CLANG=/usr/lib/llvm-3.5/bin/clang
