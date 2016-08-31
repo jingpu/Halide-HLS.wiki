@@ -1,21 +1,24 @@
-The following has been tested on Ubuntu 14.04LTS and 15.04.
+The following has been tested on Ubuntu 14.04LTS (should also work with 16.04LTS)
 
 1. installing dependencies
 
-        sudo apt-get install build-essential git llvm-3.5 clang-3.5 zlib1g-dev libedit-dev libpng-dev
+        sudo apt-get install build-essential git zlib1g-dev libedit-dev libpng-dev
 
-2. downloading codebase
+2. installing LLVM 3.8 and Clang 3.8 (should also work with version 3.6 and 3.7 and for Ubuntu 16.04).
+
+        wget http://llvm.org/releases/3.8.1/clang+llvm-3.8.1-x86_64-linux-gnu-ubuntu-14.04.tar.xz
+        tar xvf clang+llvm-3.8.1-x86_64-linux-gnu-ubuntu-14.04.tar.xz
+        mv clang+llvm-3.8.1-x86_64-linux-gnu-ubuntu-14.04 $LLVM_INSTALL_DIR
+        export LLVM_CONFIG=${LLVM_INSTALL_DIR}/bin/llvm-config
+        export CLANG=${LLVM_INSTALL_DIR}/bin/clang
+
+3. downloading codebase
 
         git clone git@github.com:jingpu/Halide-HLS.git
-
-3. setting path to LLVM 3.5 and Clang 3.5 (also work with LLVM 3.6)
-
-        export LLVM_CONFIG=/usr/lib/llvm-3.5/bin/llvm-config
-        export CLANG=/usr/lib/llvm-3.5/bin/clang
 
 4. building Halide
 
         cd [path to Halide-HLS]
-        make -j4
+        make -j
 
     
