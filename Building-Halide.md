@@ -2,7 +2,7 @@ The following has been tested on Ubuntu 14.04LTS (should also work with 16.04LTS
 
 1. installing dependencies
 
-        sudo apt-get install build-essential git zlib1g-dev libedit-dev libpng-dev
+        sudo apt-get install build-essential git zlib1g-dev libedit-dev libpng-dev libjpeg-dev
 
 2. installing LLVM 3.8 and Clang 3.8 (should also work with version 3.6 and 3.7 and for Ubuntu 16.04).
 
